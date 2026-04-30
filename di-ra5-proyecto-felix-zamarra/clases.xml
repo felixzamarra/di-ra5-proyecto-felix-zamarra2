@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>1</IdSocio>
+    <IdClase>101</IdClase>
+    <Nombre>Yoga Vinyasa</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-01-10T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>2</IdSocio>
+    <IdClase>102</IdClase>
+    <Nombre>Spinning Intenso</Nombre>
+    <Tipo>Ciclismo</Tipo>
+    <Fecha>2025-01-11T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>3</IdSocio>
+    <IdClase>103</IdClase>
+    <Nombre>Body Pump</Nombre>
+    <Tipo>Fuerza</Tipo>
+    <Fecha>2025-01-12T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>4</IdSocio>
+    <IdClase>104</IdClase>
+    <Nombre>Zumba Fitness</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-01-12T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>5</IdSocio>
+    <IdClase>105</IdClase>
+    <Nombre>Pilates Mat</Nombre>
+    <Tipo>Pilates</Tipo>
+    <Fecha>2025-01-13T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>6</IdSocio>
+    <IdClase>106</IdClase>
+    <Nombre>CrossFit WOD</Nombre>
+    <Tipo>Funcional</Tipo>
+    <Fecha>2025-01-14T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>7</IdSocio>
+    <IdClase>107</IdClase>
+    <Nombre>Yoga Hatha</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-01-14T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>8</IdSocio>
+    <IdClase>108</IdClase>
+    <Nombre>Spinning Rhythm</Nombre>
+    <Tipo>Ciclismo</Tipo>
+    <Fecha>2025-01-15T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>9</IdSocio>
+    <IdClase>109</IdClase>
+    <Nombre>TRX Suspension</Nombre>
+    <Tipo>Funcional</Tipo>
+    <Fecha>2025-01-16T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>10</IdSocio>
+    <IdClase>110</IdClase>
+    <Nombre>Body Combat</Nombre>
+    <Tipo>Artes Marciales</Tipo>
+    <Fecha>2025-01-17T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>11</IdSocio>
+    <IdClase>111</IdClase>
+    <Nombre>Aquagym</Nombre>
+    <Tipo>Acuático</Tipo>
+    <Fecha>2025-01-18T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>12</IdSocio>
+    <IdClase>112</IdClase>
+    <Nombre>Dance Hall</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-01-18T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>13</IdSocio>
+    <IdClase>113</IdClase>
+    <Nombre>GAP</Nombre>
+    <Tipo>Fuerza</Tipo>
+    <Fecha>2025-01-19T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>14</IdSocio>
+    <IdClase>114</IdClase>
+    <Nombre>Spinning HIIT</Nombre>
+    <Tipo>Ciclismo</Tipo>
+    <Fecha>2025-01-20T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>15</IdSocio>
+    <IdClase>115</IdClase>
+    <Nombre>Yoga Flow</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-01-21T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>16</IdSocio>
+    <IdClase>116</IdClase>
+    <Nombre>Body Balance</Nombre>
+    <Tipo>Pilates</Tipo>
+    <Fecha>2025-01-21T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>17</IdSocio>
+    <IdClase>117</IdClase>
+    <Nombre>Kick Boxing</Nombre>
+    <Tipo>Artes Marciales</Tipo>
+    <Fecha>2025-01-22T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>18</IdSocio>
+    <IdClase>118</IdClase>
+    <Nombre>Zumba Step</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-01-23T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>19</IdSocio>
+    <IdClase>119</IdClase>
+    <Nombre>Functional Training</Nombre>
+    <Tipo>Funcional</Tipo>
+    <Fecha>2025-01-24T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>20</IdSocio>
+    <IdClase>120</IdClase>
+    <Nombre>Yin Yoga</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-01-25T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>21</IdSocio>
+    <IdClase>121</IdClase>
+    <Nombre>Spinning Classic</Nombre>
+    <Tipo>Ciclismo</Tipo>
+    <Fecha>2025-01-25T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>22</IdSocio>
+    <IdClase>122</IdClase>
+    <Nombre>ABT</Nombre>
+    <Tipo>Fuerza</Tipo>
+    <Fecha>2025-01-26T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>23</IdSocio>
+    <IdClase>123</IdClase>
+    <Nombre>Street Dance</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-01-27T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>24</IdSocio>
+    <IdClase>124</IdClase>
+    <Nombre>Pilates Reformer</Nombre>
+    <Tipo>Pilates</Tipo>
+    <Fecha>2025-01-28T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>25</IdSocio>
+    <IdClase>125</IdClase>
+    <Nombre>CrossFit Open</Nombre>
+    <Tipo>Funcional</Tipo>
+    <Fecha>2025-01-28T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>26</IdSocio>
+    <IdClase>126</IdClase>
+    <Nombre>Aqua Spinning</Nombre>
+    <Tipo>Acuático</Tipo>
+    <Fecha>2025-01-29T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>27</IdSocio>
+    <IdClase>127</IdClase>
+    <Nombre>Yoga Ashtanga</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-01-30T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>28</IdSocio>
+    <IdClase>128</IdClase>
+    <Nombre>Body Attack</Nombre>
+    <Tipo>Artes Marciales</Tipo>
+    <Fecha>2025-01-31T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>29</IdSocio>
+    <IdClase>129</IdClase>
+    <Nombre>Cardio Step</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-02-01T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>30</IdSocio>
+    <IdClase>130</IdClase>
+    <Nombre>HIIT Training</Nombre>
+    <Tipo>Funcional</Tipo>
+    <Fecha>2025-02-01T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>31</IdSocio>
+    <IdClase>131</IdClase>
+    <Nombre>Pilates Suelo</Nombre>
+    <Tipo>Pilates</Tipo>
+    <Fecha>2025-02-02T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>32</IdSocio>
+    <IdClase>132</IdClase>
+    <Nombre>Spinning Power</Nombre>
+    <Tipo>Ciclismo</Tipo>
+    <Fecha>2025-02-03T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>33</IdSocio>
+    <IdClase>133</IdClase>
+    <Nombre>Yoga Restaurativo</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-02-04T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>34</IdSocio>
+    <IdClase>134</IdClase>
+    <Nombre>Zumba Kids</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-02-04T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>35</IdSocio>
+    <IdClase>135</IdClase>
+    <Nombre>Body Sculpt</Nombre>
+    <Tipo>Fuerza</Tipo>
+    <Fecha>2025-02-05T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>36</IdSocio>
+    <IdClase>136</IdClase>
+    <Nombre>CrossFit Heroes</Nombre>
+    <Tipo>Funcional</Tipo>
+    <Fecha>2025-02-06T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>37</IdSocio>
+    <IdClase>137</IdClase>
+    <Nombre>Meditación Guiada</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-02-07T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>38</IdSocio>
+    <IdClase>138</IdClase>
+    <Nombre>Aqua Dance</Nombre>
+    <Tipo>Acuático</Tipo>
+    <Fecha>2025-02-08T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>39</IdSocio>
+    <IdClase>139</IdClase>
+    <Nombre>Total Body</Nombre>
+    <Tipo>Fuerza</Tipo>
+    <Fecha>2025-02-08T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>40</IdSocio>
+    <IdClase>140</IdClase>
+    <Nombre>Latino Dance</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-02-09T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>41</IdSocio>
+    <IdClase>141</IdClase>
+    <Nombre>Yoga Prenatal</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-02-10T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>42</IdSocio>
+    <IdClase>142</IdClase>
+    <Nombre>Indoor Cycling</Nombre>
+    <Tipo>Ciclismo</Tipo>
+    <Fecha>2025-02-11T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>43</IdSocio>
+    <IdClase>143</IdClase>
+    <Nombre>Pilates Stretch</Nombre>
+    <Tipo>Pilates</Tipo>
+    <Fecha>2025-02-11T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>44</IdSocio>
+    <IdClase>144</IdClase>
+    <Nombre>Fight Do</Nombre>
+    <Tipo>Artes Marciales</Tipo>
+    <Fecha>2025-02-12T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>45</IdSocio>
+    <IdClase>145</IdClase>
+    <Nombre>Step Basic</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-02-13T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>46</IdSocio>
+    <IdClase>146</IdClase>
+    <Nombre>Yoga Power</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-02-14T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>47</IdSocio>
+    <IdClase>147</IdClase>
+    <Nombre>Body Pump Express</Nombre>
+    <Tipo>Fuerza</Tipo>
+    <Fecha>2025-02-15T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>48</IdSocio>
+    <IdClase>148</IdClase>
+    <Nombre>Zumba Gold</Nombre>
+    <Tipo>Baile</Tipo>
+    <Fecha>2025-02-15T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>49</IdSocio>
+    <IdClase>149</IdClase>
+    <Nombre>Military Training</Nombre>
+    <Tipo>Funcional</Tipo>
+    <Fecha>2025-02-16T00:00:00</Fecha>
+  </ClaseGimnasio>
+  <ClaseGimnasio>
+    <IdSocio>50</IdSocio>
+    <IdClase>150</IdClase>
+    <Nombre>Yoga Aéreo</Nombre>
+    <Tipo>Yoga</Tipo>
+    <Fecha>2025-02-17T00:00:00</Fecha>
+  </ClaseGimnasio>
+</ArrayOfClaseGimnasio>

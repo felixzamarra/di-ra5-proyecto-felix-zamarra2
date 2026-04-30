@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSocio>
+  <Socio>
+    <Id>1</Id>
+    <Nombre>Andrés</Nombre>
+    <Apellidos>García López</Apellidos>
+    <FechaInscripcion>2024-01-15T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>2</Id>
+    <Nombre>Marta</Nombre>
+    <Apellidos>Sánchez Ruiz</Apellidos>
+    <FechaInscripcion>2024-02-20T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>3</Id>
+    <Nombre>Carlos</Nombre>
+    <Apellidos>Fernández Gil</Apellidos>
+    <FechaInscripcion>2024-03-10T00:00:00</FechaInscripcion>
+    <Cuota>59.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>4</Id>
+    <Nombre>Lucía</Nombre>
+    <Apellidos>Pérez Ortega</Apellidos>
+    <FechaInscripcion>2024-04-05T00:00:00</FechaInscripcion>
+    <Cuota>44.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>5</Id>
+    <Nombre>Diego</Nombre>
+    <Apellidos>Martín Castro</Apellidos>
+    <FechaInscripcion>2024-05-18T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>6</Id>
+    <Nombre>Sara</Nombre>
+    <Apellidos>Lozano Díaz</Apellidos>
+    <FechaInscripcion>2024-06-22T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>7</Id>
+    <Nombre>Pablo</Nombre>
+    <Apellidos>Núñez Ramos</Apellidos>
+    <FechaInscripcion>2024-07-30T00:00:00</FechaInscripcion>
+    <Cuota>54.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>8</Id>
+    <Nombre>Elena</Nombre>
+    <Apellidos>Domínguez García</Apellidos>
+    <FechaInscripcion>2024-08-12T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>9</Id>
+    <Nombre>Álvaro</Nombre>
+    <Apellidos>Vargas Muñoz</Apellidos>
+    <FechaInscripcion>2024-09-25T00:00:00</FechaInscripcion>
+    <Cuota>59.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>10</Id>
+    <Nombre>Claudia</Nombre>
+    <Apellidos>Herrera Campos</Apellidos>
+    <FechaInscripcion>2024-10-08T00:00:00</FechaInscripcion>
+    <Cuota>44.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>11</Id>
+    <Nombre>Sergio</Nombre>
+    <Apellidos>Rivas Torres</Apellidos>
+    <FechaInscripcion>2024-11-14T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>12</Id>
+    <Nombre>Patricia</Nombre>
+    <Apellidos>Mendoza León</Apellidos>
+    <FechaInscripcion>2024-12-01T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>13</Id>
+    <Nombre>Raúl</Nombre>
+    <Apellidos>Cruz Flores</Apellidos>
+    <FechaInscripcion>2025-01-19T00:00:00</FechaInscripcion>
+    <Cuota>54.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>14</Id>
+    <Nombre>Beatriz</Nombre>
+    <Apellidos>Guzmán Rojas</Apellidos>
+    <FechaInscripcion>2025-02-03T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>15</Id>
+    <Nombre>Adrián</Nombre>
+    <Apellidos>Silva Paredes</Apellidos>
+    <FechaInscripcion>2025-02-17T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>16</Id>
+    <Nombre>Laura</Nombre>
+    <Apellidos>Romero Esteban</Apellidos>
+    <FechaInscripcion>2025-03-05T00:00:00</FechaInscripcion>
+    <Cuota>59.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>17</Id>
+    <Nombre>Javier</Nombre>
+    <Apellidos>Vega Santana</Apellidos>
+    <FechaInscripcion>2025-03-22T00:00:00</FechaInscripcion>
+    <Cuota>44.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>18</Id>
+    <Nombre>Ana</Nombre>
+    <Apellidos>Montero Iglesias</Apellidos>
+    <FechaInscripcion>2025-04-10T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>19</Id>
+    <Nombre>David</Nombre>
+    <Apellidos>Pascual Galán</Apellidos>
+    <FechaInscripcion>2025-04-28T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>20</Id>
+    <Nombre>Marina</Nombre>
+    <Apellidos>Soto Bueno</Apellidos>
+    <FechaInscripcion>2025-05-15T00:00:00</FechaInscripcion>
+    <Cuota>54.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>21</Id>
+    <Nombre>Jorge</Nombre>
+    <Apellidos>Cabrera Gil</Apellidos>
+    <FechaInscripcion>2023-06-10T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>22</Id>
+    <Nombre>Natalia</Nombre>
+    <Apellidos>Peña Osorio</Apellidos>
+    <FechaInscripcion>2023-07-22T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>23</Id>
+    <Nombre>Roberto</Nombre>
+    <Apellidos>Moya Soler</Apellidos>
+    <FechaInscripcion>2023-08-14T00:00:00</FechaInscripcion>
+    <Cuota>59.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>24</Id>
+    <Nombre>Sandra</Nombre>
+    <Apellidos>Gallardo Expósito</Apellidos>
+    <FechaInscripcion>2023-09-30T00:00:00</FechaInscripcion>
+    <Cuota>44.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>25</Id>
+    <Nombre>Iván</Nombre>
+    <Apellidos>Benítez Aguilar</Apellidos>
+    <FechaInscripcion>2023-10-05T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>26</Id>
+    <Nombre>Celia</Nombre>
+    <Apellidos>Rey Heredia</Apellidos>
+    <FechaInscripcion>2023-11-18T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>27</Id>
+    <Nombre>Víctor</Nombre>
+    <Apellidos>Castaño Rincón</Apellidos>
+    <FechaInscripcion>2023-12-22T00:00:00</FechaInscripcion>
+    <Cuota>54.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>28</Id>
+    <Nombre>Alicia</Nombre>
+    <Apellidos>Tapia Linares</Apellidos>
+    <FechaInscripcion>2024-01-09T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>29</Id>
+    <Nombre>Francisco</Nombre>
+    <Apellidos>Cano Robles</Apellidos>
+    <FechaInscripcion>2024-02-14T00:00:00</FechaInscripcion>
+    <Cuota>59.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>30</Id>
+    <Nombre>Gloria</Nombre>
+    <Apellidos>Navarro Puga</Apellidos>
+    <FechaInscripcion>2024-03-21T00:00:00</FechaInscripcion>
+    <Cuota>44.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>31</Id>
+    <Nombre>Óscar</Nombre>
+    <Apellidos>Marín Delgado</Apellidos>
+    <FechaInscripcion>2024-04-02T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>32</Id>
+    <Nombre>Inés</Nombre>
+    <Apellidos>Serrano Duque</Apellidos>
+    <FechaInscripcion>2024-05-11T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>33</Id>
+    <Nombre>Héctor</Nombre>
+    <Apellidos>Miranda Palacios</Apellidos>
+    <FechaInscripcion>2024-06-07T00:00:00</FechaInscripcion>
+    <Cuota>54.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>34</Id>
+    <Nombre>Esther</Nombre>
+    <Apellidos>Roldán Zabala</Apellidos>
+    <FechaInscripcion>2024-07-19T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>35</Id>
+    <Nombre>Manuel</Nombre>
+    <Apellidos>Nieto Quintero</Apellidos>
+    <FechaInscripcion>2024-08-28T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>36</Id>
+    <Nombre>Rosa</Nombre>
+    <Apellidos>Lara Ceballos</Apellidos>
+    <FechaInscripcion>2024-09-13T00:00:00</FechaInscripcion>
+    <Cuota>59.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>37</Id>
+    <Nombre>Alberto</Nombre>
+    <Apellidos>Aguilera Fonseca</Apellidos>
+    <FechaInscripcion>2024-10-26T00:00:00</FechaInscripcion>
+    <Cuota>44.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>38</Id>
+    <Nombre>Teresa</Nombre>
+    <Apellidos>Bermúdez Peralta</Apellidos>
+    <FechaInscripcion>2024-11-08T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>39</Id>
+    <Nombre>Emilio</Nombre>
+    <Apellidos>Zambrano Casas</Apellidos>
+    <FechaInscripcion>2024-12-15T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>40</Id>
+    <Nombre>Mónica</Nombre>
+    <Apellidos>Real Villa</Apellidos>
+    <FechaInscripcion>2025-01-04T00:00:00</FechaInscripcion>
+    <Cuota>54.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>41</Id>
+    <Nombre>Ismael</Nombre>
+    <Apellidos>Toro Pacheco</Apellidos>
+    <FechaInscripcion>2025-01-27T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>42</Id>
+    <Nombre>Lorena</Nombre>
+    <Apellidos>Santos Acedo</Apellidos>
+    <FechaInscripcion>2025-02-09T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>43</Id>
+    <Nombre>Felipe</Nombre>
+    <Apellidos>Rivera Acosta</Apellidos>
+    <FechaInscripcion>2025-03-02T00:00:00</FechaInscripcion>
+    <Cuota>59.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>44</Id>
+    <Nombre>Noelia</Nombre>
+    <Apellidos>Ochoa Perera</Apellidos>
+    <FechaInscripcion>2025-03-20T00:00:00</FechaInscripcion>
+    <Cuota>44.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>45</Id>
+    <Nombre>Guillermo</Nombre>
+    <Apellidos>Escobar Pino</Apellidos>
+    <FechaInscripcion>2025-04-14T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>46</Id>
+    <Nombre>Nerea</Nombre>
+    <Apellidos>Valero Barrios</Apellidos>
+    <FechaInscripcion>2025-04-30T00:00:00</FechaInscripcion>
+    <Cuota>49.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+  <Socio>
+    <Id>47</Id>
+    <Nombre>Marcos</Nombre>
+    <Apellidos>Blesa Roca</Apellidos>
+    <FechaInscripcion>2025-05-08T00:00:00</FechaInscripcion>
+    <Cuota>54.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>48</Id>
+    <Nombre>Julia</Nombre>
+    <Apellidos>Pombo Aranda</Apellidos>
+    <FechaInscripcion>2025-05-19T00:00:00</FechaInscripcion>
+    <Cuota>39.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>49</Id>
+    <Nombre>Samuel</Nombre>
+    <Apellidos>Novoa Casado</Apellidos>
+    <FechaInscripcion>2025-06-01T00:00:00</FechaInscripcion>
+    <Cuota>59.99</Cuota>
+    <Activo>true</Activo>
+  </Socio>
+  <Socio>
+    <Id>50</Id>
+    <Nombre>Clara</Nombre>
+    <Apellidos>Gámez Luque</Apellidos>
+    <FechaInscripcion>2025-06-10T00:00:00</FechaInscripcion>
+    <Cuota>44.99</Cuota>
+    <Activo>false</Activo>
+  </Socio>
+</ArrayOfSocio>

@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2008/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+
+  <PageHeader>
+    <Height>1.8cm</Height>
+    <PrintOnFirstPage>true</PrintOnFirstPage>
+    <PrintOnLastPage>true</PrintOnLastPage>
+    <ReportItems>
+      <Textbox Name="TituloEncabezado">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>INFORME DE CLASES — GIMNASIO</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>16pt</FontSize><FontWeight>Bold</FontWeight><Color>White</Color></Style>
+        </TextRun></TextRuns><Style><TextAlign>Center</TextAlign></Style></Paragraph></Paragraphs>
+        <Top>0.1cm</Top><Left>0cm</Left><Height>1.2cm</Height><Width>17cm</Width>
+        <Style><BackgroundColor>#1F4E79</BackgroundColor><VerticalAlign>Middle</VerticalAlign></Style>
+      </Textbox>
+      <Textbox Name="FechaEncabezado">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>=Format(Now(), "dd/MM/yyyy HH:mm")</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>8pt</FontSize><Color>#555555</Color></Style>
+        </TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs>
+        <Top>1.35cm</Top><Left>0cm</Left><Height>0.4cm</Height><Width>17cm</Width>
+        <Style><PaddingRight>2pt</PaddingRight></Style>
+      </Textbox>
+    </ReportItems>
+    <Style><Border><Style>None</Style></Border></Style>
+  </PageHeader>
+
+  <PageFooter>
+    <Height>0.8cm</Height>
+    <PrintOnFirstPage>true</PrintOnFirstPage>
+    <PrintOnLastPage>true</PrintOnLastPage>
+    <ReportItems>
+      <Textbox Name="NumeroPagina">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>="Página " &amp; Globals!PageNumber &amp; " de " &amp; Globals!TotalPages</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>9pt</FontSize><Color>#555555</Color></Style>
+        </TextRun></TextRuns><Style><TextAlign>Center</TextAlign></Style></Paragraph></Paragraphs>
+        <Top>0.1cm</Top><Left>0cm</Left><Height>0.6cm</Height><Width>17cm</Width>
+        <Style />
+      </Textbox>
+    </ReportItems>
+    <Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border></Style>
+  </PageFooter>
+
+  <Body>
+    <ReportItems>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!-- TABLA 1: Listado completo de clases     -->
+      <!-- ═══════════════════════════════════════ -->
+      <Textbox Name="TituloTabla1">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>1. Listado completo de clases</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>11pt</FontSize><FontWeight>Bold</FontWeight><Color>White</Color></Style>
+        </TextRun></TextRuns><Style /></Paragraph></Paragraphs>
+        <Top>0.2cm</Top><Left>0cm</Left><Height>0.7cm</Height><Width>17cm</Width>
+        <Style><BackgroundColor>#2E75B6</BackgroundColor><VerticalAlign>Middle</VerticalAlign><PaddingLeft>5pt</PaddingLeft></Style>
+      </Textbox>
+
+      <Tablix Name="Tablix1">
+        <TablixBody>
+          <TablixColumns>
+            <TablixColumn><Width>1.5cm</Width></TablixColumn>
+            <TablixColumn><Width>1.5cm</Width></TablixColumn>
+            <TablixColumn><Width>4.5cm</Width></TablixColumn>
+            <TablixColumn><Width>3cm</Width></TablixColumn>
+            <TablixColumn><Width>3cm</Width></TablixColumn>
+            <TablixColumn><Width>3.5cm</Width></TablixColumn>
+          </TablixColumns>
+          <TablixRows>
+            <TablixRow>
+              <Height>0.65cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="H1a"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>ID Socio</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="H1b"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>ID Clase</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="H1c"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Nombre</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="H1d"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Tipo</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="H1e"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Fecha</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="H1f"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Mes (calculado)</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.6cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="DIdSocio"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!IdSocio.Value</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="DIdClase"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!IdClase.Value</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="DNombre"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!Nombre.Value</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="DTipo"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!Tipo.Value</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="DFecha"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Format(Fields!Fecha.Value,"dd/MM/yyyy")</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <!-- CAMPO CALCULADO 1: Nombre del mes -->
+                <TablixCell><CellContents><Textbox Name="DMes"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=MonthName(Month(Fields!Fecha.Value))</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+          </TablixRows>
+        </TablixBody>
+        <TablixColumnHierarchy>
+          <TablixMembers>
+            <TablixMember /><TablixMember /><TablixMember /><TablixMember /><TablixMember /><TablixMember />
+          </TablixMembers>
+        </TablixColumnHierarchy>
+        <TablixRowHierarchy>
+          <TablixMembers>
+            <TablixMember><KeepWithGroup>After</KeepWithGroup></TablixMember>
+            <TablixMember><Group Name="DetallesClase" /></TablixMember>
+          </TablixMembers>
+        </TablixRowHierarchy>
+        <DataSetName>DataSetClases</DataSetName>
+        <Top>1.1cm</Top><Left>0cm</Left><Height>1.25cm</Height><Width>17cm</Width>
+        <Style><Border><Style>None</Style></Border></Style>
+      </Tablix>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!-- TABLA 2: Resumen por tipo de clase      -->
+      <!-- ═══════════════════════════════════════ -->
+      <Textbox Name="TituloTabla2">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>2. Resumen por tipo de clase</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>11pt</FontSize><FontWeight>Bold</FontWeight><Color>White</Color></Style>
+        </TextRun></TextRuns><Style /></Paragraph></Paragraphs>
+        <Top>34cm</Top><Left>0cm</Left><Height>0.7cm</Height><Width>17cm</Width>
+        <Style><BackgroundColor>#2E75B6</BackgroundColor><VerticalAlign>Middle</VerticalAlign><PaddingLeft>5pt</PaddingLeft></Style>
+      </Textbox>
+
+      <Tablix Name="TablaTipo">
+        <TablixBody>
+          <TablixColumns>
+            <TablixColumn><Width>5cm</Width></TablixColumn>
+            <TablixColumn><Width>4cm</Width></TablixColumn>
+            <TablixColumn><Width>4cm</Width></TablixColumn>
+            <TablixColumn><Width>4cm</Width></TablixColumn>
+          </TablixColumns>
+          <TablixRows>
+            <TablixRow>
+              <Height>0.65cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="TH1"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Tipo</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="TH2"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Nº Clases</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="TH3"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>% del Total</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="TH4"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Clases en Enero</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.6cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="TTipo"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!Tipo.Value</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="TCount"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Count(Fields!IdClase.Value)</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <!-- CAMPO CALCULADO 2: Porcentaje del total -->
+                <TablixCell><CellContents><Textbox Name="TPorcentaje"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Format(Count(Fields!IdClase.Value) / CountDistinct(Fields!IdClase.Value, "DataSetClases") * 100, "0.0") &amp; " %"</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <!-- CAMPO CALCULADO 3: Clases en enero -->
+                <TablixCell><CellContents><Textbox Name="TEnero"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Count(IIF(Month(Fields!Fecha.Value) = 1, Fields!IdClase.Value, Nothing))</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+          </TablixRows>
+        </TablixBody>
+        <TablixColumnHierarchy>
+          <TablixMembers>
+            <TablixMember /><TablixMember /><TablixMember /><TablixMember />
+          </TablixMembers>
+        </TablixColumnHierarchy>
+        <TablixRowHierarchy>
+          <TablixMembers>
+            <TablixMember><KeepWithGroup>After</KeepWithGroup></TablixMember>
+            <TablixMember>
+              <Group Name="GrupoTipo">
+                <GroupExpressions>
+                  <GroupExpression>=Fields!Tipo.Value</GroupExpression>
+                </GroupExpressions>
+              </Group>
+            </TablixMember>
+          </TablixMembers>
+        </TablixRowHierarchy>
+        <DataSetName>DataSetClases</DataSetName>
+        <Top>34.9cm</Top><Left>0cm</Left><Height>1.25cm</Height><Width>17cm</Width>
+        <Style><Border><Style>None</Style></Border></Style>
+      </Tablix>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!-- TABLA 3: Clases agrupadas por mes       -->
+      <!-- ═══════════════════════════════════════ -->
+      <Textbox Name="TituloTabla3">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>3. Clases por mes</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>11pt</FontSize><FontWeight>Bold</FontWeight><Color>White</Color></Style>
+        </TextRun></TextRuns><Style /></Paragraph></Paragraphs>
+        <Top>44cm</Top><Left>0cm</Left><Height>0.7cm</Height><Width>8cm</Width>
+        <Style><BackgroundColor>#2E75B6</BackgroundColor><VerticalAlign>Middle</VerticalAlign><PaddingLeft>5pt</PaddingLeft></Style>
+      </Textbox>
+
+      <Tablix Name="TablaMes">
+        <TablixBody>
+          <TablixColumns>
+            <TablixColumn><Width>4cm</Width></TablixColumn>
+            <TablixColumn><Width>4cm</Width></TablixColumn>
+          </TablixColumns>
+          <TablixRows>
+            <TablixRow>
+              <Height>0.65cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="MH1"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Mes</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="MH2"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Nº Clases</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.6cm</Height>
+              <TablixCells>
+                <!-- CAMPO CALCULADO 4: Nombre del mes del grupo -->
+                <TablixCell><CellContents><Textbox Name="MMes"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=MonthName(Month(Fields!Fecha.Value))</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="MCount"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Count(Fields!IdClase.Value)</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+          </TablixRows>
+        </TablixBody>
+        <TablixColumnHierarchy>
+          <TablixMembers>
+            <TablixMember /><TablixMember />
+          </TablixMembers>
+        </TablixColumnHierarchy>
+        <TablixRowHierarchy>
+          <TablixMembers>
+            <TablixMember><KeepWithGroup>After</KeepWithGroup></TablixMember>
+            <TablixMember>
+              <Group Name="GrupoMes">
+                <GroupExpressions>
+                  <GroupExpression>=Month(Fields!Fecha.Value)</GroupExpression>
+                </GroupExpressions>
+              </Group>
+            </TablixMember>
+          </TablixMembers>
+        </TablixRowHierarchy>
+        <DataSetName>DataSetClases</DataSetName>
+        <Top>44.9cm</Top><Left>0cm</Left><Height>1.25cm</Height><Width>8cm</Width>
+        <Style><Border><Style>None</Style></Border></Style>
+      </Tablix>
+
+      <!-- ══════════════════════════════════════════ -->
+      <!-- TABLA 4: Totales generales (pie de informe)-->
+      <!-- ══════════════════════════════════════════ -->
+      <Textbox Name="TituloTabla4">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>4. Totales generales</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>11pt</FontSize><FontWeight>Bold</FontWeight><Color>White</Color></Style>
+        </TextRun></TextRuns><Style /></Paragraph></Paragraphs>
+        <Top>44cm</Top><Left>9cm</Left><Height>0.7cm</Height><Width>8cm</Width>
+        <Style><BackgroundColor>#2E75B6</BackgroundColor><VerticalAlign>Middle</VerticalAlign><PaddingLeft>5pt</PaddingLeft></Style>
+      </Textbox>
+
+      <Tablix Name="TablaTotales">
+        <TablixBody>
+          <TablixColumns>
+            <TablixColumn><Width>4cm</Width></TablixColumn>
+            <TablixColumn><Width>4cm</Width></TablixColumn>
+          </TablixColumns>
+          <TablixRows>
+            <TablixRow>
+              <Height>0.65cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="ToH1"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Concepto</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="ToH2"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Valor</Value><Style><FontWeight>Bold</FontWeight><Color>White</Color></Style></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><BackgroundColor>#2E75B6</BackgroundColor><Border><Color>White</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.6cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="ToC1"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Total de clases</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <!-- CAMPO CALCULADO 5: Total clases -->
+                <TablixCell><CellContents><Textbox Name="ToV1"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Count(Fields!IdClase.Value, "DataSetClases")</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.6cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="ToC2"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>Tipos distintos</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <!-- CAMPO CALCULADO 6: Tipos distintos -->
+                <TablixCell><CellContents><Textbox Name="ToV2"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=CountDistinct(Fields!Tipo.Value, "DataSetClases")</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.6cm</Height>
+              <TablixCells>
+                <TablixCell><CellContents><Textbox Name="ToC3"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>ID de clase más alto</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+                <TablixCell><CellContents><Textbox Name="ToV3"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Max(Fields!IdClase.Value, "DataSetClases")</Value><Style /></TextRun></TextRuns><Style /></Paragraph></Paragraphs><Style><Border><Color>LightGrey</Color><Style>Solid</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>2pt</PaddingTop><PaddingBottom>2pt</PaddingBottom></Style></Textbox></CellContents></TablixCell>
+              </TablixCells>
+            </TablixRow>
+          </TablixRows>
+        </TablixBody>
+        <TablixColumnHierarchy>
+          <TablixMembers>
+            <TablixMember /><TablixMember />
+          </TablixMembers>
+        </TablixColumnHierarchy>
+        <TablixRowHierarchy>
+          <TablixMembers>
+            <TablixMember><KeepWithGroup>After</KeepWithGroup></TablixMember>
+            <TablixMember><Group Name="GrupoTotales1" /></TablixMember>
+            <TablixMember><Group Name="GrupoTotales2" /></TablixMember>
+            <TablixMember><Group Name="GrupoTotales3" /></TablixMember>
+          </TablixMembers>
+        </TablixRowHierarchy>
+        <DataSetName>DataSetClases</DataSetName>
+        <Top>44.9cm</Top><Left>9cm</Left><Height>2.45cm</Height><Width>8cm</Width>
+        <Style><Border><Style>None</Style></Border></Style>
+      </Tablix>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!-- GRÁFICO 1: Barras — Clases por tipo     -->
+      <!-- ═══════════════════════════════════════ -->
+      <Textbox Name="TituloGrafico1">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>Gráfico 1 — Número de clases por tipo</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>11pt</FontSize><FontWeight>Bold</FontWeight><Color>White</Color></Style>
+        </TextRun></TextRuns><Style /></Paragraph></Paragraphs>
+        <Top>52cm</Top><Left>0cm</Left><Height>0.7cm</Height><Width>17cm</Width>
+        <Style><BackgroundColor>#2E75B6</BackgroundColor><VerticalAlign>Middle</VerticalAlign><PaddingLeft>5pt</PaddingLeft></Style>
+      </Textbox>
+
+      <Chart Name="GraficoTipo">
+        <ChartTitle>
+          <Caption>Clases por Tipo</Caption>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>12pt</FontSize><FontWeight>Bold</FontWeight></Style>
+        </ChartTitle>
+        <ChartLegend>
+          <Visible>true</Visible>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>9pt</FontSize></Style>
+        </ChartLegend>
+        <ChartData>
+          <ChartSeriesCollection>
+            <ChartSeries Name="SeriesTipo">
+              <ChartDataPoints>
+                <ChartDataPoint>
+                  <ChartDataPointValues>
+                    <Y>=Count(Fields!IdClase.Value)</Y>
+                  </ChartDataPointValues>
+                  <Style><BackgroundColor>#2E75B6</BackgroundColor></Style>
+                </ChartDataPoint>
+              </ChartDataPoints>
+              <ChartCategoryGroupings>
+                <ChartCategoryGrouping>
+                  <GroupExpressions>
+                    <GroupExpression>=Fields!Tipo.Value</GroupExpression>
+                  </GroupExpressions>
+                  <Label>=Fields!Tipo.Value</Label>
+                </ChartCategoryGrouping>
+              </ChartCategoryGroupings>
+              <ChartSeriesGroupings>
+                <ChartSeriesGrouping>
+                  <GroupExpressions />
+                </ChartSeriesGrouping>
+              </ChartSeriesGroupings>
+              <Type>Column</Type>
+              <Style><BackgroundColor>#2E75B6</BackgroundColor></Style>
+              <DataLabel>
+                <Visible>true</Visible>
+                <Style><FontFamily>Calibri</FontFamily><FontSize>8pt</FontSize><FontWeight>Bold</FontWeight></Style>
+              </DataLabel>
+            </ChartSeries>
+          </ChartSeriesCollection>
+        </ChartData>
+        <DataSetName>DataSetClases</DataSetName>
+        <Top>52.9cm</Top><Left>0cm</Left><Height>10cm</Height><Width>17cm</Width>
+        <Style><Border><Style>None</Style></Border></Style>
+      </Chart>
+
+      <!-- ══════════════════════════════════════════ -->
+      <!-- GRÁFICO 2: Circular — Distribución de tipos-->
+      <!-- ══════════════════════════════════════════ -->
+      <Textbox Name="TituloGrafico2">
+        <CanGrow>true</CanGrow><KeepTogether>true</KeepTogether>
+        <Paragraphs><Paragraph><TextRuns><TextRun>
+          <Value>Gráfico 2 — Distribución porcentual por tipo</Value>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>11pt</FontSize><FontWeight>Bold</FontWeight><Color>White</Color></Style>
+        </TextRun></TextRuns><Style /></Paragraph></Paragraphs>
+        <Top>64cm</Top><Left>0cm</Left><Height>0.7cm</Height><Width>17cm</Width>
+        <Style><BackgroundColor>#2E75B6</BackgroundColor><VerticalAlign>Middle</VerticalAlign><PaddingLeft>5pt</PaddingLeft></Style>
+      </Textbox>
+
+      <Chart Name="GraficoPie">
+        <ChartTitle>
+          <Caption>Distribución por Tipo (%)</Caption>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>12pt</FontSize><FontWeight>Bold</FontWeight></Style>
+        </ChartTitle>
+        <ChartLegend>
+          <Visible>true</Visible>
+          <Style><FontFamily>Calibri</FontFamily><FontSize>9pt</FontSize></Style>
+        </ChartLegend>
+        <ChartData>
+          <ChartSeriesCollection>
+            <ChartSeries Name="SeriesPie">
+              <ChartDataPoints>
+                <ChartDataPoint>
+                  <ChartDataPointValues>
+                    <Y>=Count(Fields!IdClase.Value)</Y>
+                  </ChartDataPointValues>
+                </ChartDataPoint>
+              </ChartDataPoints>
+              <ChartCategoryGroupings>
+                <ChartCategoryGrouping>
+                  <GroupExpressions>
+                    <GroupExpression>=Fields!Tipo.Value</GroupExpression>
+                  </GroupExpressions>
+                  <Label>=Fields!Tipo.Value</Label>
+                </ChartCategoryGrouping>
+              </ChartCategoryGroupings>
+              <ChartSeriesGroupings>
+                <ChartSeriesGrouping>
+                  <GroupExpressions />
+                </ChartSeriesGrouping>
+              </ChartSeriesGroupings>
+              <Type>Pie</Type>
+              <DataLabel>
+                <Visible>true</Visible>
+                <Label>=Format(Percentage,"0.0") &amp; "%"</Label>
+                <Style><FontFamily>Calibri</FontFamily><FontSize>8pt</FontSize><FontWeight>Bold</FontWeight></Style>
+              </DataLabel>
+            </ChartSeries>
+          </ChartSeriesCollection>
+        </ChartData>
+        <DataSetName>DataSetClases</DataSetName>
+        <Top>64.9cm</Top><Left>0cm</Left><Height>10cm</Height><Width>17cm</Width>
+        <Style><Border><Style>None</Style></Border></Style>
+      </Chart>
+
+    </ReportItems>
+    <Height>76cm</Height>
+    <Style />
+  </Body>
+
+  <Width>6.52442in</Width>
+  <Page>
+    <PageHeight>29.7cm</PageHeight>
+    <PageWidth>21cm</PageWidth>
+    <LeftMargin>2cm</LeftMargin>
+    <RightMargin>2cm</RightMargin>
+    <TopMargin>2cm</TopMargin>
+    <BottomMargin>2cm</BottomMargin>
+    <ColumnSpacing>0.13cm</ColumnSpacing>
+    <Style />
+  </Page>
+  <AutoRefresh>0</AutoRefresh>
+
+  <DataSources>
+    <DataSource Name="DataSourceClases">
+      <ConnectionProperties>
+        <DataProvider>System.Data.DataSet</DataProvider>
+        <ConnectString>/* Local Connection */</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>bc1a7742-11ef-4bb3-9c37-28fb7e9c59fa</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+
+  <DataSets>
+    <DataSet Name="DataSetClases">
+      <Query>
+        <DataSourceName>DataSourceClases</DataSourceName>
+        <CommandText>/* Local Query */</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="IdSocio"><DataField>IdSocio</DataField><rd:TypeName>System.Int32</rd:TypeName></Field>
+        <Field Name="IdClase"><DataField>IdClase</DataField><rd:TypeName>System.Int32</rd:TypeName></Field>
+        <Field Name="Nombre"><DataField>Nombre</DataField><rd:TypeName>System.String</rd:TypeName></Field>
+        <Field Name="Tipo"><DataField>Tipo</DataField><rd:TypeName>System.String</rd:TypeName></Field>
+        <Field Name="Fecha"><DataField>Fecha</DataField><rd:TypeName>System.DateTime</rd:TypeName></Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:DataSetName>di_ra5_proyecto_felix_zamarra.Modelo</rd:DataSetName>
+        <rd:TableName>ClaseGimnasio</rd:TableName>
+        <rd:ObjectDataSourceType>di_ra5_proyecto_felix_zamarra.Modelo.ClaseGimnasio, di-ra5-proyecto-felix-zamarra, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</rd:ObjectDataSourceType>
+      </rd:DataSetInfo>
+    </DataSet>
+  </DataSets>
+
+  <rd:ReportUnitType>Cm</rd:ReportUnitType>
+  <rd:ReportID>a3f29851-bc4d-4aa3-81d2-56bb978ea9bc</rd:ReportID>
+</Report>
